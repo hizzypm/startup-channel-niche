@@ -63,28 +63,30 @@ def music():
             m=ch[[1,3,2,4,3,2,4,3][b]]+12;p=tone(note(m),1.5,.008,.32)+.25*tone(2*note(m),1.5,.004,.14);j=int((t+b*D/8)*SR);n=min(len(p),len(out)-j)
             if n>0 and (k>0 or b%2==0):out[j:j+n]+=(p[:n]*.055)[:,None]*np.array([1-.3*(b%2),.7+.3*(b%2)])
         t+=D;k+=1
-    return filt(out,2600)[:N]
-mode=F.get('music',{}).get('mode','full');rms=lambda x:np.sqrt(np.mean(x**2)+1e-12);sp=np.abs(v)>.02;V=rms(v[sp]);v=v*(10**(-20/20)/V)
+    for c in (0,1):out[:,c]=filt(out[:,c],2600)   # one channel at a time keeps a 10-minute film light on memory
+    return out[:N]
+mode=F.get('music',{}).get('mode','full');rms=lambda x:float(np.sqrt(np.vdot(x,x)/max(1,x.size)+1e-12));sp=np.abs(v)>.02;V=rms(v[sp]);v*=.1/V
 m=music() if mode!='none' else np.zeros((N,2),'float32')
 if mode!='none':
-    m=m*(10**((-34+F['music'].get('gain',0) if 'music' in F else -34)/20)/rms(m))
+    m=np.ascontiguousarray(m,dtype='float32').copy();m*=float(10**((-34+F.get('music',{}).get('gain',0))/20)/rms(m))
     w=int(.25*SR);act=np.convolve(sp.astype('float32'),np.ones(w)/w,'same')if N<SR*30 else np.convolve(np.add.reduceat(sp.astype('float32'),np.arange(0,N,480))/480,np.ones(25)/25,'same').repeat(480)[:N]
-    m*=(1.45-.45*np.clip(act*2.5,0,1))[:,None]
-    f=np.ones(N);n=int(1.2*SR);f[:n]=np.linspace(.3,1,n);n=int(2.2*SR);f[-n:]*=np.linspace(1,0,n)
+    act=np.pad(act,(0,max(0,N-len(act))),'edge').astype('float32');g=1.45-.45*np.clip(act*2.5,0,1);m[:,0]*=g;m[:,1]*=g;del g,act
+    f=np.ones(N,'float32');n=int(1.2*SR);f[:n]=np.linspace(.3,1,n);n=int(2.2*SR);f[-n:]*=np.linspace(1,0,n)
     if mode=='hook':
         h=next((l['start'] for l in W['lines'] if l['section']!='hook'),35);i=int(h*SR);n=int(4*SR);f[i:i+n]*=np.linspace(1,0,len(f[i:i+n]));f[i+n:]=0
-    m*=f[:,None]
-y=v[:,None]+m+fx[:N]
+    m[:,0]*=f;m[:,1]*=f
+gap=20*np.log10(rms(v[sp])/rms(m[sp])) if mode=='full' else None
+m+=fx[:N];del fx;m[:,0]+=v;m[:,1]+=v;y=m
 for e in P['events']:
     if e['s']!='clipaudio':continue
     r=subprocess.run(['ffmpeg','-v','error','-ss',str(e['in']),'-t',str(e['len']),'-i',str(ep/e['src']),'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True)
     if r.returncode or not r.stdout:print('WARN no sound in',e['src']);continue
     x=np.frombuffer(r.stdout,'float32').reshape(-1,2).copy();x*=10**(-20/20)/rms(x)*e['gain'];n=min(9600,len(x)//4);x[-n:]*=np.linspace(1,0,n)[:,None];i=int(e['t']*SR);y[i:i+len(x)]+=x[:N-i]
-sf.write(B/'raw.wav',y.astype('float32'),SR,subtype='FLOAT')
+sf.write(B/'raw.wav',y,SR,subtype='FLOAT');del y,m
 def meas(f):
     r=subprocess.run(['ffmpeg','-hide_banner','-i',str(f),'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;return json.loads(re.search(r'\{[^{}]*\}',r)[0])
 q=meas(B/'raw.wav');g=-14-float(q['input_i']);subprocess.run(['ffmpeg','-v','error','-y','-i',str(B/'raw.wav'),'-af',f'volume={g:.2f}dB,alimiter=limit=0.82:attack=4:release=60:level=false','-ar',str(SR),'-c:a','pcm_s16le',str(B/'mix.wav')],check=True);(B/'raw.wav').unlink()
-q=meas(B/'mix.wav');gap=20*np.log10(rms(v[sp])/rms(m[sp])) if mode=='full' else None
+q=meas(B/'mix.wav')
 json.dump({'lufs':float(q['input_i']),'peak':float(q['input_tp']),'voice_over_music_db':gap and round(float(gap),1),'effects':used},open(B/'sound.json','w'));print(f"Loudness {q['input_i']} LUFS, peak {q['input_tp']} dB, {used} effects"+(f', voice {gap:.0f} dB above music' if gap else ''))
 src=B/('preview.mp4' if pv else 'video.mp4')
 if src.exists():
