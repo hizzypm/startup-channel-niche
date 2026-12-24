@@ -1,0 +1,41 @@
+{
+ "look": "blueprint",
+ "scenes": [
+  {
+   "from": "g0",
+   "theme": "blueprint",
+   "items": [
+    {
+     "kind": "list",
+     "items": [
+      {
+       "title": "Find a boring problem",
+       "sub": "People already pay for it"
+      },
+      {
+       "title": "Fix one piece"
+      },
+      {
+       "title": "Own the customer",
+       "hot": true
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g1",
+   "theme": "blueprint",
+   "items": [
+    {
+     "kind": "quote",
+     "style": "serif",
+     "text": "Nobody copies boring.",
+     "source": "The rule"
+    }
+   ],
+   "source": "Source: example, 2024"
+  }
+ ]
+}

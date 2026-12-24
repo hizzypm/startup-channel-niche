@@ -1,0 +1,41 @@
+{
+ "look": "ledger",
+ "scenes": [
+  {
+   "from": "g0",
+   "theme": "ledger",
+   "items": [
+    {
+     "kind": "timeline",
+     "items": [
+      {
+       "date": "2003",
+       "text": "Starts alone"
+      },
+      {
+       "date": "2008",
+       "text": "First hires"
+      },
+      {
+       "date": "2015",
+       "text": "Sells"
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g1",
+   "theme": "ledger",
+   "items": [
+    {
+     "kind": "quote",
+     "text": "The buyer paid ==all cash== and kept the founder.",
+     "source": "example.com · March 2024"
+    }
+   ],
+   "source": "Source: example, 2024"
+  }
+ ]
+}

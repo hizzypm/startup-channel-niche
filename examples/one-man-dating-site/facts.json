@@ -1,0 +1,9 @@
+[{"claim":"Match Group agreed to buy PlentyOfFish for $575 million in cash, announced July 14, 2015","lines":["h1"],"source":"Match Group press release, SEC filing","url":"https://www.sec.gov/Archives/edgar/data/0000891103/000110465915051704/a15-15646_1ex99d1.htm","status":"checked"},
+{"claim":"Frind was the sole owner","lines":["h2","c2","h1"],"source":"Associated Press via KSL","url":"https://www.ksl.com/article/35495146/match-group-buys-canadian-dating-site-plentyoffish","status":"checked"},
+{"claim":"Started partly to improve a résumé","lines":["h3"],"source":"Entrepreneur","url":"https://entrepreneur.com/business-news/this-guy-sold-his-startup-for-575-million-in-cash-and/248468","status":"checked"},
+{"claim":"Launched from an apartment in 2003; free service, mostly ad revenue","lines":["a1","a2"],"source":"Associated Press via KSL","url":"https://www.ksl.com/article/35495146/match-group-buys-canadian-dating-site-plentyoffish","status":"checked"},
+{"claim":"Over 1 billion page views with one employee (the founder's own statement)","lines":["b1"],"source":"Microsoft BizSpark interview","url":"https://learn.microsoft.com/en-us/archive/blogs/bizspark_featured_startups/interview-with-markus-frind-founder-and-sole-developer-of-plentyoffish-com","status":"checked"},
+{"claim":"About 75 employees at the time of the sale","lines":["b2"],"source":"Business Insider","url":"https://www.businessinsider.in/a-man-who-just-sold-his-startup-for-575-million-in-cash-gets-to-keep-every-single-penny-heres-how-he-did-it/articleshow/48077165.cms","status":"checked"},
+{"claim":"$575M / 75 = $7.67M per employee","lines":["b3"],"kind":"math","source":"","url":"","status":"checked"},
+{"claim":"Half-ownership example is a hypothetical","lines":["c1"],"kind":"opinion"},
+{"claim":"Closing question is advice, not a figure","lines":["c4","h4"],"kind":"opinion"}]

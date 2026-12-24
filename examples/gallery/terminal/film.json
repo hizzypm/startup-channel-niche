@@ -1,0 +1,52 @@
+{
+ "look": "terminal",
+ "scenes": [
+  {
+   "from": "g0",
+   "theme": "terminal",
+   "items": [
+    {
+     "kind": "text",
+     "text": "0 employees\n*1 server*"
+    },
+    {
+     "kind": "race",
+     "names": [
+      "Alpha",
+      "Beta",
+      "Gamma"
+     ],
+     "frames": [
+      {
+       "t": "2019",
+       "v": [
+        10,
+        4,
+        2
+       ]
+      },
+      {
+       "t": "2021",
+       "v": [
+        14,
+        16,
+        6
+       ]
+      },
+      {
+       "t": "2023",
+       "v": [
+        17,
+        30,
+        41
+       ]
+      }
+     ],
+     "dur": 3,
+     "suffix": "M"
+    }
+   ],
+   "source": "Source: example, 2024"
+  }
+ ]
+}

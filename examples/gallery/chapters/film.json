@@ -1,0 +1,247 @@
+{
+ "look": "chapters",
+ "scenes": [
+  {
+   "from": "g0",
+   "theme": "ink",
+   "items": [
+    {
+     "kind": "text",
+     "text": "The app is *free.*\nSo who pays?"
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g1",
+   "theme": "burgundy",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "phone",
+       "chat": [
+        {
+         "them": "We want to buy you."
+        },
+        {
+         "me": "How much?"
+        },
+        {
+         "them": "Name a price."
+        }
+       ],
+       "name": "Unknown number"
+      },
+      {
+       "kind": "text",
+       "text": "Then the phone *rang*",
+       "align": "left",
+       "max": 800
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g2",
+   "theme": "blue",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "phone",
+       "paywall": {
+        "emoji": "🔥",
+        "title": "Go Premium",
+        "price": "$9.99 / month"
+       }
+      },
+      {
+       "kind": "number",
+       "value": 5,
+       "suffix": "%",
+       "label": "ever pay"
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g3",
+   "theme": "teal",
+   "items": [
+    {
+     "kind": "steps",
+     "steps": [
+      {
+       "title": "FIND",
+       "emoji": "🔎"
+      },
+      {
+       "title": "COPY",
+       "emoji": "📋"
+      },
+      {
+       "title": "POST",
+       "emoji": "📱"
+      },
+      {
+       "title": "PAY",
+       "emoji": "💸"
+      },
+      {
+       "title": "REPEAT",
+       "emoji": "🔁"
+      }
+     ],
+     "active": 3
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g4",
+   "theme": "green",
+   "items": [
+    {
+     "kind": "table",
+     "head": [
+      "",
+      "Year 1",
+      "Year 2"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Boring app",
+        "yes",
+        "yes"
+       ]
+      },
+      {
+       "cells": [
+        "Hype app",
+        "yes",
+        "no"
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g5",
+   "theme": "purple",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "ring",
+       "value": 45,
+       "text": "45¢",
+       "label": "of each dollar"
+      },
+      {
+       "kind": "ring",
+       "countdown": 10,
+       "text": "10",
+       "color": "warn",
+       "label": "Take a guess"
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g6",
+   "theme": "orange",
+   "items": [
+    {
+     "kind": "flow",
+     "nodes": [
+      "You",
+      "The app",
+      "Advertiser"
+     ],
+     "labels": [
+      "attention",
+      "your time"
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g7",
+   "theme": "cream",
+   "items": [
+    {
+     "kind": "hbars",
+     "title": "Revenue by source",
+     "items": [
+      {
+       "label": "Subscriptions",
+       "value": 80,
+       "text": "80%",
+       "color": "acc"
+      },
+      {
+       "label": "Ads",
+       "value": 14,
+       "text": "14%",
+       "color": "blue"
+      },
+      {
+       "label": "Other",
+       "value": 6,
+       "text": "6%",
+       "color": "grey"
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g8",
+   "theme": "ink",
+   "items": [
+    {
+     "kind": "people",
+     "n": 10,
+     "keep": 3,
+     "drop": 0.8,
+     "label": "Day 30",
+     "result": "3 left"
+    },
+    {
+     "kind": "bars",
+     "h": 300,
+     "items": [
+      {
+       "label": "Free",
+       "value": 95,
+       "text": "95%",
+       "color": "grey"
+      },
+      {
+       "label": "Paid",
+       "value": 5,
+       "text": "5%",
+       "color": "good"
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  }
+ ]
+}

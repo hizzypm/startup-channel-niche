@@ -1,0 +1,20 @@
+[
+ {
+  "file": "assets/wiki.png",
+  "credit": "en.wikipedia.org",
+  "license": "screenshot for commentary",
+  "page": "https://en.wikipedia.org/wiki/Plenty_of_Fish"
+ },
+ {
+  "file": "assets/desk.jpg",
+  "credit": "lilyball",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/33808496@N00/68121583"
+ },
+ {
+  "file": "assets/vancouver.mp4",
+  "credit": "Vidaerc",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vancouver_at_Twilight.webm"
+ }
+]

@@ -1,0 +1,105 @@
+{
+ "title": "He Built It Alone. It Sold for $575 Million.",
+ "promise": "The one decision that let a solo founder keep the whole cheque",
+ "minutes": 1,
+ "voice": {
+  "provider": "edge",
+  "voice": "en-US-AndrewNeural",
+  "rate": 1.05
+ },
+ "youtube": {
+  "titles": [
+   "He Built It Alone. It Sold for $575 Million.",
+   "The $575M Startup With One Owner",
+   "No Investors. One Founder. $575 Million."
+  ],
+  "summary": "Markus Frind started a free dating site from an apartment in 2003 to sharpen a résumé. In 2015 it sold for $575 million in cash, and the founder owned all of it. This is the decision that made the difference.",
+  "tags": [
+   "startup story",
+   "solo founder",
+   "bootstrapped startup",
+   "plenty of fish",
+   "founder story",
+   "business breakdown"
+  ],
+  "question": "Would you rather own 100% of something small, or 10% of something huge?",
+  "intro": "The $575M sale"
+ },
+ "lines": [
+  {
+   "id": "h1",
+   "section": "hook",
+   "text": "In 2015, one man sold a dating site for 575 million dollars. In cash."
+  },
+  {
+   "id": "h2",
+   "section": "hook",
+   "text": "No investors. No partners. He owned all of it."
+  },
+  {
+   "id": "h3",
+   "section": "hook",
+   "text": "And he partly built it to improve his résumé."
+  },
+  {
+   "id": "h4",
+   "section": "hook",
+   "text": "It comes down to one decision. But it's not the one you think."
+  },
+  {
+   "id": "a1",
+   "section": "free",
+   "text": "It's 2003. Vancouver. Markus Frind launches a website from his apartment."
+  },
+  {
+   "id": "a2",
+   "section": "free",
+   "text": "The big dating sites charge you. His is free, and ads pay the bills."
+  },
+  {
+   "id": "a3",
+   "section": "free",
+   "text": "The crowd shows up. So who's running all this?"
+  },
+  {
+   "id": "b1",
+   "section": "team",
+   "text": "Him. He told Microsoft the site passed a billion page views with one employee."
+  },
+  {
+   "id": "b2",
+   "section": "team",
+   "text": "By the sale, there were about 75. Do the rough math."
+  },
+  {
+   "id": "b3",
+   "section": "team",
+   "text": "That's over seven million dollars for every person in the building."
+  },
+  {
+   "id": "b4",
+   "section": "team",
+   "text": "But here's the part people miss."
+  },
+  {
+   "id": "c1",
+   "section": "own",
+   "text": "Say investors own half. You sell, and half the money walks out the door."
+  },
+  {
+   "id": "c2",
+   "section": "own",
+   "text": "Frind never sold a slice. So when Match Group called, every dollar had one owner."
+  },
+  {
+   "id": "c3",
+   "section": "own",
+   "text": "That was the decision. Not free. Not the code. Staying small enough to own."
+  },
+  {
+   "id": "c4",
+   "section": "own",
+   "text": "So before you raise money, ask yourself one question. What if I just kept it?"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "look": "midnight",
+ "scenes": [
+  {
+   "from": "g0",
+   "theme": "midnight",
+   "items": [
+    {
+     "kind": "line",
+     "title": "MONTHLY REVENUE",
+     "axis": "$#M",
+     "points": [
+      {
+       "x": "Jan",
+       "y": 0.2
+      },
+      {
+       "x": "Mar",
+       "y": 0.5
+      },
+      {
+       "x": "May",
+       "y": 1.1
+      },
+      {
+       "x": "Jul",
+       "y": 1.0
+      },
+      {
+       "x": "Sep",
+       "y": 2.4
+      }
+     ],
+     "goal": {
+      "y": 2,
+      "text": "$2M goal"
+     },
+     "tag": "$2.4M"
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g1",
+   "theme": "danger",
+   "items": [
+    {
+     "kind": "line",
+     "title": "SHARE PRICE",
+     "points": [
+      {
+       "x": "Mon",
+       "y": 40
+      },
+      {
+       "x": "Tue",
+       "y": 42
+      },
+      {
+       "x": "Wed",
+       "y": 41
+      },
+      {
+       "x": "Thu",
+       "y": 18
+      },
+      {
+       "x": "Fri",
+       "y": 15
+      }
+     ],
+     "crash": 2,
+     "tag": "-63%"
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g2",
+   "theme": "mint",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "icon",
+       "emoji": "🦉",
+       "name": "Mystery app",
+       "mystery": true
+      },
+      {
+       "kind": "icon",
+       "letters": "Ab",
+       "name": "Dead app",
+       "dead": 0.6
+      },
+      {
+       "kind": "stamp",
+       "text": "ACQUIRED"
+      }
+     ]
+    },
+    {
+     "kind": "split",
+     "title": "Where the money goes",
+     "items": [
+      {
+       "label": "Store",
+       "value": 30
+      },
+      {
+       "label": "You",
+       "value": 70
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  },
+  {
+   "from": "g3",
+   "theme": "midnight",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "calendar",
+       "title": "March",
+       "mark": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "kind": "comments",
+       "items": [
+        "Where do I get this?",
+        "Take my money",
+        "Link??"
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "Source: example, 2024"
+  }
+ ]
+}

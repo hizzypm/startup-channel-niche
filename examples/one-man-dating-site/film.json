@@ -1,0 +1,408 @@
+{
+ "look": "midnight",
+ "music": {
+  "mode": "full"
+ },
+ "scenes": [
+  {
+   "from": "h1",
+   "theme": "midnight",
+   "loop": "decision",
+   "items": [
+    {
+     "kind": "number",
+     "value": 575,
+     "prefix": "$",
+     "suffix": "M",
+     "on": "h1:dating site",
+     "size": 300,
+     "label": "IN CASH",
+     "enter": "pop"
+    },
+    {
+     "kind": "text",
+     "text": "One man. One website.",
+     "size": "m",
+     "on": -0.2
+    }
+   ],
+   "source": "Match Group press release, July 14 2015"
+  },
+  {
+   "from": "h2",
+   "theme": "mint",
+   "layout": "row",
+   "items": [
+    {
+     "kind": "card",
+     "emoji": "🚫",
+     "title": "No investors"
+    },
+    {
+     "kind": "card",
+     "emoji": "🚫",
+     "title": "No partners",
+     "on": "h2:No partners"
+    },
+    {
+     "kind": "number",
+     "value": 100,
+     "suffix": "%",
+     "label": "HIS",
+     "on": "h2:He owned"
+    }
+   ]
+  },
+  {
+   "from": "h3",
+   "theme": "midnight",
+   "items": [
+    {
+     "kind": "letter",
+     "head": "Résumé",
+     "under": "SKILLS",
+     "body": "Building websites\nLearning fast\nA dating site, apparently",
+     "stamp": "$575M",
+     "stampOn": "h3:résumé",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "from": "h4",
+   "theme": "midnight",
+   "loop": "missed",
+   "items": [
+    {
+     "kind": "text",
+     "text": "It comes down to *one decision*",
+     "size": "l"
+    },
+    {
+     "kind": "locked",
+     "text": "Staying small enough to own",
+     "on": "h4:decision"
+    },
+    {
+     "kind": "pill",
+     "text": "Not the one you think",
+     "color": "warn",
+     "on": "h4:not the"
+    }
+   ]
+  },
+  {
+   "from": "a1",
+   "chapter": {
+    "n": 1,
+    "title": "The free site"
+   },
+   "items": [
+    {
+     "kind": "chapter",
+     "n": 1,
+     "value": "2003",
+     "title": "The free site"
+    }
+   ]
+  },
+  {
+   "from": "a1:Vancouver",
+   "lower": {
+    "title": "Vancouver, Canada",
+    "sub": "Markus Frind, one apartment, one computer",
+    "on": "a1:Markus"
+   },
+   "source": "Footage: Vidaerc, CC BY 3.0",
+   "clip": {
+    "src": "assets/vancouver.mp4",
+    "in": 0.5
+   }
+  },
+  {
+   "from": "a2",
+   "theme": "midnight",
+   "items": [
+    {
+     "kind": "versus",
+     "a": {
+      "emoji": "💳",
+      "title": "Big dating sites",
+      "sub": "Pay every month"
+     },
+     "b": {
+      "emoji": "🐟",
+      "title": "Plenty of Fish",
+      "sub": "Free, paid for by ads",
+      "on": "a2:His is"
+     },
+     "winner": "b",
+     "winOn": "a2:ads"
+    }
+   ]
+  },
+  {
+   "from": "a3",
+   "theme": "mint",
+   "items": [
+    {
+     "kind": "dots",
+     "n": 120,
+     "cols": 24,
+     "lit": 120,
+     "fill": 0.2,
+     "color": "acc"
+    },
+    {
+     "kind": "text",
+     "text": "Who's running all this?",
+     "size": "m",
+     "on": "a3:who's"
+    }
+   ]
+  },
+  {
+   "from": "b1",
+   "chapter": {
+    "n": 2,
+    "title": "The team"
+   },
+   "theme": "mint",
+   "items": [
+    {
+     "kind": "people",
+     "n": 1,
+     "color": "acc",
+     "scale": 1.8
+    },
+    {
+     "kind": "number",
+     "value": 1000000000,
+     "on": "b1:billion",
+     "size": 170,
+     "label": "page views",
+     "sub": "by his own account",
+     "count": 0.8
+    }
+   ],
+   "source": "Interview with Microsoft BizSpark"
+  },
+  {
+   "from": "b2",
+   "theme": "midnight",
+   "items": [
+    {
+     "kind": "number",
+     "value": 575,
+     "prefix": "$",
+     "suffix": "M",
+     "label": "sale price"
+    },
+    {
+     "kind": "text",
+     "text": "÷",
+     "size": "l",
+     "on": "b2:75"
+    },
+    {
+     "kind": "number",
+     "value": 75,
+     "label": "people",
+     "color": "blue",
+     "on": "b2:75"
+    },
+    {
+     "kind": "text",
+     "text": "= ?",
+     "size": "l",
+     "on": "b2:rough"
+    }
+   ],
+   "source": "Headcount: Business Insider, 2015",
+   "layout": "row"
+  },
+  {
+   "from": "b3",
+   "theme": "mint",
+   "items": [
+    {
+     "kind": "number",
+     "value": 7.7,
+     "decimals": 1,
+     "prefix": "$",
+     "suffix": "M",
+     "size": 280,
+     "label": "PER PERSON"
+    },
+    {
+     "kind": "people",
+     "n": 10,
+     "on": "b3:every",
+     "color": "acc"
+    }
+   ]
+  },
+  {
+   "from": "b4",
+   "dim": 0.35,
+   "lower": {
+    "title": "The part people miss",
+    "on": 0.1
+   },
+   "photo": "assets/desk.jpg"
+  },
+  {
+   "from": "c1",
+   "chapter": {
+    "n": 3,
+    "title": "The slice"
+   },
+   "theme": "danger",
+   "items": [
+    {
+     "kind": "split",
+     "title": "If you had raised money",
+     "items": [
+      {
+       "label": "You",
+       "value": 50,
+       "color": "good"
+      },
+      {
+       "label": "Investors",
+       "value": 50,
+       "color": "bad"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Half walks *out the door*",
+     "size": "m",
+     "on": "c1:half the"
+    }
+   ]
+  },
+  {
+   "from": "c2",
+   "theme": "midnight",
+   "items": [
+    {
+     "kind": "browser",
+     "src": "assets/wiki.png",
+     "url": "en.wikipedia.org/wiki/Plenty_of_Fish",
+     "marks": [
+      {
+       "text": "575 million",
+       "on": "c2:Match"
+      }
+     ],
+     "w": 1300,
+     "h": 620,
+     "zoom": 1.5,
+     "boxes": {
+      "575 million": [
+       [
+        0.4789818548387097,
+        1.78828125,
+        0.06169354838709677,
+        0.014516129032258065
+       ]
+      ],
+      "Markus Frind": [
+       [
+        0.6510836693548387,
+        0.5798261088709677,
+        0.06625504032258064,
+        0.012903225806451613
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "pill",
+     "text": "One owner",
+     "color": "good",
+     "solid": true,
+     "on": "c2:one owner"
+    }
+   ]
+  },
+  {
+   "from": "c3",
+   "theme": "mint",
+   "pays": "decision",
+   "items": [
+    {
+     "kind": "text",
+     "text": "That was the decision",
+     "size": "m"
+    },
+    {
+     "kind": "list",
+     "on": "c3:Not free",
+     "items": [
+      {
+       "title": "Not free",
+       "k": "✗"
+      },
+      {
+       "title": "Not the code",
+       "k": "✗",
+       "on": "c3:Not the"
+      },
+      {
+       "title": "Staying small enough to own",
+       "k": "✓",
+       "hot": true,
+       "on": "c3:Staying"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "c4",
+   "theme": "midnight",
+   "pays": "missed",
+   "items": [
+    {
+     "kind": "text",
+     "text": "Before you raise money",
+     "size": "m"
+    },
+    {
+     "kind": "text",
+     "text": "What if I just *kept it?*",
+     "size": "xl",
+     "on": "c4:What"
+    }
+   ]
+  }
+ ],
+ "thumbs": [
+  {
+   "theme": "midnight",
+   "layout": "row",
+   "items": [
+    {
+     "kind": "text",
+     "text": "ONE\nOWNER",
+     "size": 230,
+     "align": "left"
+    },
+    {
+     "kind": "number",
+     "value": "$575M",
+     "size": 300
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "from": "h1",
+   "to": "h4"
+  }
+ ]
+}
